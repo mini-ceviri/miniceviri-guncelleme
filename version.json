@@ -1,9 +1,9 @@
 {
   "versionCode": 54,
-  "versionName": "4.22.1-test",
-  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.22.0/miniceviri.apk",
-  "sha256": "44694512a95a05f1cb995eed402d7116cf106849c66885e1d840917ebb3ba0d2",
-  "notes": "TEST: otomatik güncelleme denemesi (kurulmayacak)",
+  "versionName": "4.23.0",
+  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.23.0/miniceviri.apk",
+  "sha256": "61dfba717cf0afa7d32ef2271d08d3c6bdd50a7ffac38ecb7954f369aa458a60",
+  "notes": "Güncelleme artık her açılışta ekranda 'Güncelleme var' diye görünür; 'Sonra' desen bile uygulamayı her açtığında tekrar hatırlatılır. Güncelleme GitHub'dan indirilir.",
   "force": false,
   "minVersionCode": 0
 }
