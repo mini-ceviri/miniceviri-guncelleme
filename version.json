@@ -2,8 +2,8 @@
   "versionCode": 68,
   "versionName": "4.28.8",
   "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.28.8/miniceviri.apk",
-  "sha256": "598e71239d6850a2130223d69943669e82e20b1a63ab62aa36244a7d4edf230a",
-  "notes": "v4.28.8: Uygulama paketi com.mini.ceviri oldu (her yerde Mini Ceviri). Uygulama adi Mini Ceviri, surum 4.28.8 (68). Site altbilgisindeki yonetim bagi kaldirildi.",
-  "force": false,
+  "sha256": "e87d163779469b1928dc8506c374d0c99c1d90c590cf070726425b97cc384551",
+  "notes": "test 2",
+  "force": true,
   "minVersionCode": 0
 }
