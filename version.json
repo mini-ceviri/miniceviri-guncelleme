@@ -1,9 +1,9 @@
 {
-  "versionCode": 55,
-  "versionName": "4.24.0",
-  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.24.0/miniceviri.apk",
-  "sha256": "a6abb7f61faae1b586ef1f31c27977518e8a8756d2e2462e6e9871ac5a138619",
-  "notes": "test 1",
-  "force": true,
+  "versionCode": 56,
+  "versionName": "4.25.0",
+  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.25.0/miniceviri.apk",
+  "sha256": "1370229057f3ed578ec646eebf48af03824dbddfccad1190e3c5d99da956ac81",
+  "notes": "Küçük hata düzeltmeleri ve kararlılık iyileştirmeleri.",
+  "force": false,
   "minVersionCode": 0
 }
