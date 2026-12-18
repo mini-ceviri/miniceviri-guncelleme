@@ -1,9 +1,9 @@
 {
-  "versionCode": 61,
-  "versionName": "4.28.1",
-  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.28.1/miniceviri.apk",
-  "sha256": "ff4eb2734529cec7e4c0813739031095bb86daca59c8695234966bae899d6b1c",
-  "notes": "v4.28.1: Alt sekme cubugunun altindaki bosluk kaldirildi (gezinme cubugu payi iki kez sayiliyordu). Ana ekran artik her telefonda ekran yuksekligine tam oturuyor.",
+  "versionCode": 67,
+  "versionName": "4.28.7",
+  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.28.7/miniceviri.apk",
+  "sha256": "850a5d7e53bd2756d18ea9751c15e9e1893d127f84157b8bdf5c010fc5c75f23",
+  "notes": "v4.28.7: Guncelleme adresleri yeni GitHub hesabina (mini-ceviri/miniceviri-guncelleme) tasindi. Uygulama adi Mini Ceviri; kullanim sartlari bagi kucultuldu; En Uygun Otel / En Uygun Doviz kartlari; hava durumunda sehir arama ve anlik durum yazisi.",
   "force": false,
   "minVersionCode": 0
 }
