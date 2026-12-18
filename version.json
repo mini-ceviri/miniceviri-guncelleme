@@ -1,9 +1,9 @@
 {
-  "versionCode": 60,
-  "versionName": "4.28.0",
-  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.28.0/miniceviri.apk",
-  "sha256": "584eea3c6f208914492dc8e6d7502ba4943c9db1e6ea5d46857e548c27fde9e5",
-  "notes": "Güncellemeler artık gizli: pencere açılmaz, arka planda indirilip yükleyici açılır. Konum izni açılışta sorulmaz. Ana ekran telefonun ekranına otomatik uyum sağlar.",
+  "versionCode": 61,
+  "versionName": "4.28.1",
+  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.28.1/miniceviri.apk",
+  "sha256": "ff4eb2734529cec7e4c0813739031095bb86daca59c8695234966bae899d6b1c",
+  "notes": "v4.28.1: Alt sekme cubugunun altindaki bosluk kaldirildi (gezinme cubugu payi iki kez sayiliyordu). Ana ekran artik her telefonda ekran yuksekligine tam oturuyor.",
   "force": false,
   "minVersionCode": 0
 }
