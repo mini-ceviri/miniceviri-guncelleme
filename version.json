@@ -1,9 +1,9 @@
 {
-  "versionCode": 71,
-  "versionName": "4.29.1",
-  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.1/miniceviri.apk",
-  "sha256": "1ab19c9987defc315854d08cfa3eaeae5fe402cc5be0612eace4dcafe20e9e9d",
-  "notes": "v4.29.1: Sesli Asistan ve Konuşma Pratiği artık kesintisiz karşılıklı konuşuyor: tek dokun, cevabı duy, dinlemeye devam et. Uygun Otel / Uygun Döviz penceresi açılınca \"Güncelleniyor…\" yazar, dokunulmazsa 5 saniyede bir kendiliğinden yenilenir; reklam bloğu ve \"Listeyi yenile\" kaldırıldı. Telefonun geri tuşu artık çalışıyor.",
+  "versionCode": 72,
+  "versionName": "4.29.2",
+  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.2/miniceviri.apk",
+  "sha256": "ccef17512d3cdc4b4b19d3e373ec2b76929a9783c83fb380a63f7468a2dfdfc0",
+  "notes": "v4.29.2: Sesli Asistan ve Konuşma Pratiği artık kesintisiz karşılıklı konuşuyor: tek dokun, cevabı duy, dinlemeye devam et. \"Uygun Otel\" / \"Uygun Döviz\" penceresi açılınca \"Güncelleniyor…\" yazar ve dokunulmazsa 5 saniyede bir kendiliğinden yenilenir; reklam bloğu ve \"Listeyi yenile\" kaldırıldı. Telefonun geri tuşu artık çalışıyor.",
   "force": false,
   "minVersionCode": 0
 }
