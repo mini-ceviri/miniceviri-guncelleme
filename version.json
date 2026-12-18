@@ -1,9 +1,9 @@
 {
-  "versionCode": 73,
-  "versionName": "4.29.3",
-  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.3/miniceviri.apk",
-  "sha256": "bd07957c69989544c781f36c9ee1c33c9b0d24dcabfa7f441956adfc64ac30e6",
-  "notes": "v4.29.3: Konuşma Pratiği ve Sesli Asistan artık kesintisiz: sen mikrofonu kapatana kadar ekran \"Dinliyorum\" olarak sabit kalır, sessiz kaldığında mikrofon kapanıp açılmaz; cevap bitince kendiliğinden dinlemeye döner. Geri tuşu ve sayfadan çıkışta mikrofon kapanır.",
+  "versionCode": 74,
+  "versionName": "4.29.4",
+  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.4/miniceviri.apk",
+  "sha256": "7089eade7a8f61d14a735d4ed97c17ea12814a8d528168ee9cf59a2a7beeb5f4",
+  "notes": "v4.29.4: Cihaz kimliği artık sabit (Android ID) — aynı telefon \"Cihazlar\" listesinde tek cihaz olarak görünür, uygulama verisi silinse bile değişmez; cihaz modeli/markası panelde görünür. Gerçek konum: hava durumu penceresinde \"📍 Gerçek konumumu kullan\" düğmesi (yalnızca GitHub APK; dokununca konum izni ister, izin verilmezse IP tahminine düşer). Admin panelde \"Cihazlar\" ve \"Konumlar\" sayfalarına toplu silme (seçilenleri sil) eklendi; Konumlar sayfası kaynağı gösterir: GPS / IP tahmini / Seçilen şehir.",
   "force": false,
   "minVersionCode": 0
 }
