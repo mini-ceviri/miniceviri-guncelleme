@@ -1,9 +1,9 @@
 {
-  "versionCode": 69,
-  "versionName": "4.28.9",
-  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.28.9/miniceviri.apk",
-  "sha256": "203d8d0733af3e1f4a6e4cb55d00ffdf6f23ae98070a783c651a51de52730bb6",
-  "notes": "v4.28.9: Konuşma Pratiği (yapay zekâ öğretmen, Gemini) — dil seç, konuş, düzeltir; Sesli Asistan (ücretsiz); yönetim panelinde Ayarlar sayfası.",
+  "versionCode": 70,
+  "versionName": "4.29.0",
+  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.0/miniceviri.apk",
+  "sha256": "5583f087efc15e7a20bd8289ae11de1aaa9e8200a0948f4d1b6972ae0f2fcc5c",
+  "notes": "v4.29.0: Konuşma Pratiği artık daha insani ve hızlı — kısa/direkt cevaplar, gereksiz öğretmen yorumu yok, otomatik dinleme (kesintisiz sohbet), hata olursa düzeltme. Sesli Asistan: \"Ben\" ve \"Cevap\" dili seçilebilir (Türkçe/Gürcüce/İngilizce/Rusça), dili ne seçersen o dilde sesli cevap.",
   "force": false,
   "minVersionCode": 0
 }
