@@ -1,9 +1,9 @@
 {
-  "versionCode": 54,
-  "versionName": "4.23.0",
-  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.23.0/miniceviri.apk",
-  "sha256": "61dfba717cf0afa7d32ef2271d08d3c6bdd50a7ffac38ecb7954f369aa458a60",
-  "notes": "Güncelleme artık her açılışta ekranda 'Güncelleme var' diye görünür; 'Sonra' desen bile uygulamayı her açtığında tekrar hatırlatılır. Güncelleme GitHub'dan indirilir.",
+  "versionCode": 55,
+  "versionName": "4.24.0",
+  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.24.0/miniceviri.apk",
+  "sha256": "a6abb7f61faae1b586ef1f31c27977518e8a8756d2e2462e6e9871ac5a138619",
+  "notes": "Üyelik artık isteğe bağlı: Ayarlar > Üyelik'ten Üye Ol / Giriş Yap. Ayarlar'a İstek ve Önerileriniz formu eklendi. Üst çubuk artık saat/pilin altında kalmıyor.",
   "force": false,
   "minVersionCode": 0
 }
