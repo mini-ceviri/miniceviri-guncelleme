@@ -1,9 +1,9 @@
 {
-  "versionCode": 70,
-  "versionName": "4.29.0",
-  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.0/miniceviri.apk",
-  "sha256": "5583f087efc15e7a20bd8289ae11de1aaa9e8200a0948f4d1b6972ae0f2fcc5c",
-  "notes": "v4.29.0: Konuşma Pratiği artık daha insani ve hızlı — kısa/direkt cevaplar, gereksiz öğretmen yorumu yok, otomatik dinleme (kesintisiz sohbet), hata olursa düzeltme. Sesli Asistan: \"Ben\" ve \"Cevap\" dili seçilebilir (Türkçe/Gürcüce/İngilizce/Rusça), dili ne seçersen o dilde sesli cevap.",
+  "versionCode": 71,
+  "versionName": "4.29.1",
+  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.1/miniceviri.apk",
+  "sha256": "1ab19c9987defc315854d08cfa3eaeae5fe402cc5be0612eace4dcafe20e9e9d",
+  "notes": "v4.29.1: Sesli Asistan ve Konuşma Pratiği artık kesintisiz karşılıklı konuşuyor: tek dokun, cevabı duy, dinlemeye devam et. Uygun Otel / Uygun Döviz penceresi açılınca \"Güncelleniyor…\" yazar, dokunulmazsa 5 saniyede bir kendiliğinden yenilenir; reklam bloğu ve \"Listeyi yenile\" kaldırıldı. Telefonun geri tuşu artık çalışıyor.",
   "force": false,
   "minVersionCode": 0
 }
