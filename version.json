@@ -1,9 +1,9 @@
 {
-  "versionCode": 57,
-  "versionName": "4.26.0",
-  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.26.0/miniceviri.apk",
-  "sha256": "f90ff4f0cb1dc463d5cc03cf5e7995feaf3f1e729727bb6340bbcbe5ed094f7a",
-  "notes": "Güncelleme bildirimi artık açılışta açılan bir pencereyle gösteriliyor.",
+  "versionCode": 60,
+  "versionName": "4.28.0",
+  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.28.0/miniceviri.apk",
+  "sha256": "584eea3c6f208914492dc8e6d7502ba4943c9db1e6ea5d46857e548c27fde9e5",
+  "notes": "Güncellemeler artık gizli: pencere açılmaz, arka planda indirilip yükleyici açılır. Konum izni açılışta sorulmaz. Ana ekran telefonun ekranına otomatik uyum sağlar.",
   "force": false,
   "minVersionCode": 0
 }
