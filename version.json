@@ -1,0 +1,9 @@
+{
+  "versionCode": 53,
+  "versionName": "4.22.0",
+  "apk": "https://github.com/ghostbatum-gif/miniceviri-guncelleme/releases/download/v4.22.0/miniceviri.apk",
+  "sha256": "44694512a95a05f1cb995eed402d7116cf106849c66885e1d840917ebb3ba0d2",
+  "notes": "Otomatik güncelleme: yeni sürüm çıkınca uygulama kendisi indirir ve kurulum ekranını açar. Hava durumu konumundan (GPS), geçmiş sefer saatleri temizlendi, 32-bit cihaz desteği.",
+  "force": false,
+  "minVersionCode": 0
+}
