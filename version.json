@@ -1,9 +1,9 @@
 {
-  "versionCode": 74,
-  "versionName": "4.29.4",
-  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.4/miniceviri.apk",
-  "sha256": "7089eade7a8f61d14a735d4ed97c17ea12814a8d528168ee9cf59a2a7beeb5f4",
-  "notes": "v4.29.4: Cihaz kimliği artık sabit (Android ID) — aynı telefon \"Cihazlar\" listesinde tek cihaz olarak görünür, uygulama verisi silinse bile değişmez; cihaz modeli/markası panelde görünür. Gerçek konum: hava durumu penceresinde \"📍 Gerçek konumumu kullan\" düğmesi (yalnızca GitHub APK; dokununca konum izni ister, izin verilmezse IP tahminine düşer). Admin panelde \"Cihazlar\" ve \"Konumlar\" sayfalarına toplu silme (seçilenleri sil) eklendi; Konumlar sayfası kaynağı gösterir: GPS / IP tahmini / Seçilen şehir.",
+  "versionCode": 75,
+  "versionName": "4.29.5",
+  "apk": "https://github.com/mini-ceviri/miniceviri-guncelleme/releases/download/v4.29.5/miniceviri.apk",
+  "sha256": "921981bf2974d0102f70c1c98486a6d1f8215b5f351c8e8d1db04ed0172d3204",
+  "notes": "v4.29.5: (1) Çeviride yazı yazarken klavye açılınca ekranın ortada kalması/bozulması düzeltildi. (2) Kamera çeviri (fotoğraftan yazı okuma) güçlendirildi: görüntü iyileştirme + 3 farklı sayfa düzeni modu deneyip en iyi metni seçer; artık tek kelime yerine metnin tamamını okur. (3) Konumlar artık yanlış gelmez: IP tahmini kaydedilmez; hava durumunda \"Gerçek konumumu kullan\" düğmesi (izin verilince açılışta sessizce yenilenir). (4) Konuşma Pratiği / Sesli Asistan sayfasından çıkınca mikrofon ve ses hemen kesilir; konuşma tanıma iyileştirildi (sayılar, kısmi sonuç yedeği).",
   "force": false,
   "minVersionCode": 0
 }
